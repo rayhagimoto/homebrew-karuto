@@ -23,8 +23,11 @@ On Ubuntu, install the system helpers and make sure your graphics driver support
 sudo apt install grim xdg-utils
 brew install --formula rayhagimoto/karuto/karuto
 karuto --version
+karuto configure --auto
 karuto capture
 ```
+
+Run shortcut setup from a terminal inside your Wayland desktop session. It is optional and configures Ctrl+Shift+4 on Hyprland or GNOME. Run `karuto update` for future upgrades.
 
 For recording, install FFmpeg. For system audio and microphone capture, install the PulseAudio client tools. For OCR, install Tesseract and the language data you need. On Ubuntu these are available through apt as `ffmpeg`, `pulseaudio-utils`, and `tesseract-ocr`.
 

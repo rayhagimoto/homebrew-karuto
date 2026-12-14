@@ -15,9 +15,9 @@ class Karuto < Formula
   end
 
   on_linux do
-    url "https://codeload.github.com/rayhagimoto/karuto/tar.gz/bdc5f6701fa87156f4d6e1a9288e3f2bf1a19215"
-    version "0.2.0"
-    sha256 "851bd44a2f2da42bd8dff16753a84d65292440db91ef4f25ab61247c6b7ac6be"
+    url "https://codeload.github.com/rayhagimoto/karuto/tar.gz/e8ba89ddc3179d28f0da473692b3f97912965e32"
+    version "0.2.2"
+    sha256 "55e543dbab2b354e29fd02ff8ccd067ef0b9db1eb3eea419255be26910f66d01"
 
     depends_on "imagemagick" => :build
     depends_on "pkgconf" => :build
@@ -93,7 +93,9 @@ class Karuto < Formula
       as well as grim, xdg-utils, and a working Vulkan driver from your distribution.
       On Ubuntu, install grim and xdg-utils with apt.
 
-      Run karuto capture to open the picker. For launcher discovery, your desktop
+      Run karuto capture to open the picker. On Hyprland or GNOME Wayland, run
+      karuto configure --auto from your desktop session to set up Ctrl+Shift+4.
+      Run karuto update for future upgrades. For launcher discovery, your desktop
       session must include #{HOMEBREW_PREFIX}/share in XDG_DATA_DIRS.
     EOS
   end
