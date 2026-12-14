@@ -22,10 +22,11 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: Homebrew/actions/setup-homebrew@d482da0e602890d3160aade42e72c8556103bf04 # 2026.10.26.1
-      - name: Build and test the formula from this checkout
+      - name: Install and test the formula
         run: |
-          brew tap rayhagimoto/karuto "$GITHUB_WORKSPACE"
-          brew trust --formula rayhagimoto/karuto/karuto
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            brew tap --custom-remote rayhagimoto/karuto "$GITHUB_WORKSPACE"
+          fi
           brew install --formula rayhagimoto/karuto/karuto
           brew test rayhagimoto/karuto/karuto
           karuto help configure
