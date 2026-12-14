@@ -15,4 +15,4 @@ For recording, install FFmpeg. For system audio and microphone capture, install 
 
 If the launcher does not appear, add `$(brew --prefix)/share` to your desktop session's `XDG_DATA_DIRS` while preserving its existing entries. You can also open Karuto directly with `karuto capture`.
 
-The macOS cask will follow once a signed, notarized app archive is available. For now, see the [macOS source build instructions](https://github.com/rayhagimoto/karuto#installation). Windows is not supported.
+The macOS cask will follow once a signed, notarized app archive is available. For now, see the [macOS source build instructions](https://github.com/rayhagimoto/karuto#build-and-set-up-on-macos). Windows is not supported.
