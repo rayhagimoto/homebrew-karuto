@@ -1,0 +1,29 @@
+name: macOS formula
+
+on:
+  push:
+    paths:
+      - Formula/karuto.rb
+      - .github/workflows/macos.yml
+  pull_request:
+    paths:
+      - Formula/karuto.rb
+      - .github/workflows/macos.yml
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build and test the formula from this checkout
+        run: |
+          brew tap rayhagimoto/karuto "$GITHUB_WORKSPACE"
+          brew trust --formula rayhagimoto/karuto/karuto
+          brew install --formula rayhagimoto/karuto/karuto
+          brew test rayhagimoto/karuto/karuto
