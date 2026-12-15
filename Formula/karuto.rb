@@ -15,9 +15,9 @@ class Karuto < Formula
   end
 
   on_linux do
-    url "https://codeload.github.com/rayhagimoto/karuto/tar.gz/e8ba89ddc3179d28f0da473692b3f97912965e32"
-    version "0.2.2"
-    sha256 "55e543dbab2b354e29fd02ff8ccd067ef0b9db1eb3eea419255be26910f66d01"
+    url "https://codeload.github.com/rayhagimoto/karuto/tar.gz/de21d84b7cc35b19a9436b0049d0631b8426ade5"
+    version "0.2.3"
+    sha256 "421b769da057d5aa0a9e0e3ea631939f6cab9ad7d55b7a51fc2f8d670d6bcbce"
 
     depends_on "imagemagick" => :build
     depends_on "pkgconf" => :build
