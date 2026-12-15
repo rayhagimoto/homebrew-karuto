@@ -6,9 +6,9 @@ class Karuto < Formula
   depends_on "rust" => :build
 
   on_macos do
-    url "https://codeload.github.com/rayhagimoto/karuto/tar.gz/86fa98c1b96f92bdf26fe6d3cdbaa312e03592ee"
-    version "0.3.0-alpha.1"
-    sha256 "2c3d8a9ff2493f5741a5aedab5da8b9d535b40905124018f982ff78488af995c"
+    url "https://codeload.github.com/rayhagimoto/karuto/tar.gz/ae80d4780eddc3024d33c85d0e367cf77c52ffda"
+    version "0.4.0-alpha.1"
+    sha256 "f4b284fd6ae8fd033ceab949388133872539246dacd8ee923744ede9ee67c136"
 
     depends_on "librsvg" => :build
     depends_on macos: :sequoia
